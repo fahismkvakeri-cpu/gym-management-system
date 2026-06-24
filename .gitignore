@@ -1,0 +1,11 @@
+#Java
+*.class
+
+#IDE files
+.idea/
+.vscode/
+*.iml
+
+#loges
+*.log
+

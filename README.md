@@ -42,8 +42,10 @@ GymManagementSystem/
 ## ⚙️ Setup Instructions
 
 1. Clone the repository
-   ```bash
+   ``` bash
    git clone https://github.com/fahismkvakeri-cpu/gym-management-system.git
+   ```
+   
 Create the MySQL database
 
 Import database.sql into MySQL
@@ -52,9 +54,12 @@ Run the project using your IDE (IntelliJ / NetBeans / Eclipse)
 
 
 ▶️ How to Run
-Open the project in your Java IDE
-Set JDK version to 8 or above
-Run the Main.java file
+-Open the project in your Java IDE
+-Set JDK version to 8 or above
+-download mysql-connector-j-9.4.0.jar into lib
+-Run the Main.java file
+
+
 for complie 
 ```bash
  javac -cp ".;lib/mysql-connector-j-9.4.0.jar" view/*.java model/*.java Main.javac
